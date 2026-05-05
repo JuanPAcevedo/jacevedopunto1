@@ -1,14 +1,33 @@
 # Taller C2 Taller Git y Documentación
 
-Este es el punto 4 del taller de crear un README 
+acevedo barrera juan pablo
 
-## Descricion
+## Descripcion
+Proyecto en Spring Boot de pruebas para clases
+
+
+
+## Requisitos previos
 * **Java 21**
-* **Spring Boot 3.4.5**
+* **Spring Boot **
 * **Maven**
-* **Swagger UI** (OpenAPI)
+* **Swagger UI** 
+* **Eclipse IDE web** 
 
-## Cómo ejecutar
-1. Clonar el repositorio.
-2. Ejecutar `./mvnw spring-boot:run`.
-3. Acceder a Swagger en: `http://localhost:8080/swagger-ui/index.html`
+## Documentación de la api
+
+si con      http://localhost:8080/swagger-ui/index.html
+
+
+## Documentación de endpoints
+
+La API cuenta con los siguientes endpoints disponibles y verificados a través de Swagger UI:
+
+* **GET /User**: Recupera la lista completa de usuarios registrados en el sistema.
+* **POST /User**: Permite registrar un nuevo usuario enviando un JSON en el cuerpo de la petición.
+* **DELETE /User/{id}**: Elimina un usuario del sistema.
+
+Se probaron y funcionaron exitosamente.
+
+
+
